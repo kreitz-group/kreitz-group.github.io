@@ -10,6 +10,11 @@
 #   image_alt — Optional. Alt text for the image.
 
 
+- date: 2026-11-12
+  body: "Matthew Abernathy won a poster award for his poster 'Accelerated Development of Catalytic Reaction Mechanisms Using an Agentic Workflow to Orchestrate Multiscale Modeling' in the undergraduate student poster competition of the Catalysis and Reaction Engineering Division at the AIChE Annual Meeting. Congratulations, Matthew!"
+  image: "20261112_MatthewPoster.jpg"
+  image_alt: "Matthew Abernathy giving a thumbs-up next to his award-winning poster at the AIChE Annual Meeting"
+
 - date: 2026-08-27
   body: "Bjarne gave an invited lecture at the ACS Fall 2026 meeting in Chicago entitled 'Increasing the Accuracy of Thermophysical Properties of Adsorbates by Combining Various Levels of Theory' in the 'Recent Advances in Computational Heterogeneous and Electrocatalysis: Advances in Catalysis Modeling Methods' symposium."
 
