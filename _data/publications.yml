@@ -27,6 +27,19 @@
 #   featured: false
 #   image: ""
 
+- title: "RMG-Py v4: 17 Years of Open-Source Reaction Mechanism Generation"
+  authors: "Burns JW, Badger K, Blöndal K, Chung Y, Doner AC, Dong X, Harris S, Khalil N, Koo B, Li SC, Lucey D, Morgan N, Pang HW, Pekkanen TT, Porter SG, Spiekermann K, Sun S, Ufert J, Wang YT, Wu H, Xu C, Zalte AS, Zheng JW, Grinberg Dana A, Goldsmith CF, Green WH, Johnson MS, Kreitz B, West RH"
+  journal: "Journal of Chemical Information and Modeling"
+  year: 2026
+  doi: "10.1021/acs.jcim.6c02215"
+  url: "https://doi.org/10.1021/acs.jcim.6c02215"
+  arxiv_id: null
+  abstract: "Kinetic modeling describes reacting chemical systems through networks of elementary reactions and their associated rate parameters. Reaction Mechanism Generator (RMG-Py) automates the construction of these networks by simulating reaction fluxes to identify dominant chemical pathways in silico. RMG-Py v4.0.0 marks 17 years of open-source reaction mechanism generation, introducing substantial improvements in performance, usability, and chemical scope. Benchmarks demonstrate higher throughput in constructing combustion models relative to prior versions, alongside streamlined installation via Docker and binary distributions. Key new capabilities include automated library selection, improved species selection algorithms, integration with the Julia-based ReactionMechanismSimulator.jl for simulating arbitrary reactor configurations, and PySIDT-based property estimators. Heterogeneous catalysis support is improved by the addition of new adsorbate thermophysical property data, new reaction families, resonance templates of surface-bound species, and uncertainty quantification for parameter sensitivity analysis. The release also extends RMG-Py into new chemical domains, including electrochemical mechanisms for battery and CO2RR applications, and an automated fragment-based modeling framework for the pyrolysis of large molecules. Together, these advances improve new users’ experience, expand the range of tractable systems, and maintain RMG-Py at the forefront of computational kinetic modeling."
+  preprint: false
+  corresponding_author: false
+  featured: true
+  image: "m_ci6c02215_0007.png"
+
 - title: "Prospects for Using Artificial Intelligence to Understand Intrinsic Kinetics of Heterogeneous Catalytic Reactions"
   authors: "Medford AJ, Whittaker TN, Kreitz B, Flaherty DW, Kitchin JR"
   journal: "Current Opinion in Chemical Engineering"

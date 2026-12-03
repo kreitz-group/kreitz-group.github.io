@@ -13,6 +13,9 @@
 - date: 2026-11-30
   body: "Bjarne gave an invited seminar at TU Wien and the University of Vienna (Austria) in the colloquium of the special research program [TAming COmplexity in Materials Modeling (TACO)](https://sfb-taco.at/), entitled 'Taming Complexity in Catalytic Reaction Networks with Automated Mechanism Generation and Beyond-DFT Thermochemistry'. Many thanks to Jiří Pavelec for the invitation!"
 
+- date: 2026-11-23
+  body: "The new [RMG-Py v4 paper](https://doi.org/10.1021/acs.jcim.6c02215) celebrating 17 years of open-source reaction mechanism generation is now published in the Journal of Chemical Information and Modeling. The release adds new capabilities for heterogeneous catalysis, including new adsorbate thermophysical property data, reaction families, and uncertainty quantification. Congratulations to Seth and all co-authors from the RMG community!"
+
 - date: 2026-11-12
   body: "Matthew Abernathy won a poster award for his poster 'Accelerated Development of Catalytic Reaction Mechanisms Using an Agentic Workflow to Orchestrate Multiscale Modeling' in the undergraduate student poster competition of the Catalysis and Reaction Engineering Division at the AIChE Annual Meeting. Congratulations, Matthew!"
   image: "20261112_MatthewPoster.jpg"
